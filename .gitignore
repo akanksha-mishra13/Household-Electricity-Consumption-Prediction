@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+.DS_Store
+*.pyc
+data/household_power_consumption.txt
+data/dataset.zip
