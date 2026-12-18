@@ -11,8 +11,8 @@ UCI Individual Household Electric Power Consumption.
 ## Algorithms
 1. Linear Regression
 2. Decision Tree Regressor
-3. Random Forest Regressor
-4. polynomial regression
+4. Random Forest Regressor
+5. polynomial regression
 
 ## Evaluation Metrics
 - MAE
