@@ -6,6 +6,7 @@ A machine learning project that predicts household
 electricity consumption using historical power measurements.
 
 ## Dataset
+
 UCI Individual Household Electric Power Consumption.
 
 ## Algorithms
